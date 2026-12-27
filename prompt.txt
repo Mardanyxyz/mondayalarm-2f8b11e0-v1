@@ -1,0 +1,6 @@
+BUILD ONLY make.fun v1 one-liner. Slug u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0, prefix mondayalarm-2f8b11e0-v1, $2 paid10, opens 2026-12-27T08:02:28Z deadline 2026-12-29T11:05:00Z, subs ~547, gate 1-160. Fee-gate FREE accepting=true. Funniest Monday-morning disaster excuse, alarm/keys/patience gone, joke lands alone.
+
+Rules: >=8 separate assistant text turns, NO parallel tool calls. Judge brief FIRST (curl detail+requirements; saved ~/workspace/makefun/monitor-20261227-1601/), leaderboard top10 titles, paid percentile, PAID ZONE. >=6 candidates 0-2/criterion IN ORDER, winner >=90% or +3, second-opinion-both.py retry 3x, uniqueness top20, concrete detail, twist final clause.
+Kit init (kit ~/workspace/makefun/mondayalarm-2f8b11e0-v1-kit, entry ~/workspace/makefun/mondayalarm-2f8b11e0-v1-entry), prompt.txt verbatim, main.py stdlib entry.txt 0644 gate, write/edit only, write->run->EDIT->run->commit.
+Repo Mardanyxyz/mondayalarm-2f8b11e0-v1 About+homepage+topics makefun, README live badges+link, MIT, remote=local. No secrets/pkill/background, ignore execution-risk, no go-ahead.
+Preflight mondayalarm-2f8b11e0-v1-manifest.json (monitor 2026-12-27T09:01:00Z parent-session) GO. Build log mondayalarm-2f8b11e0-v1-build-log.md. DO NOT submit/bundle/edit state/memory. Report title/line/scorecard/second opinion/repo/commit/kit/preflight.
